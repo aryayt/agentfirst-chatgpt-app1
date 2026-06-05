@@ -1,0 +1,89 @@
+[
+  {
+    "slug": "ship-it",
+    "title": "ship it",
+    "tagline": "For the deploy button maximalist.",
+    "style": "terminal-minimal",
+    "shirtColor": "black",
+    "retailUsd": 29
+  },
+  {
+    "slug": "prompt-and-pray",
+    "title": "prompt and pray",
+    "tagline": "A field note from the frontier of vibe coding.",
+    "style": "terminal-minimal",
+    "shirtColor": "natural",
+    "retailUsd": 31
+  },
+  {
+    "slug": "context-window",
+    "title": "context window",
+    "tagline": "Limited space. Unlimited ambition.",
+    "style": "terminal-minimal",
+    "shirtColor": "graphite",
+    "retailUsd": 32
+  },
+  {
+    "slug": "merge-conflict-energy",
+    "title": "merge conflict energy",
+    "tagline": "For the engineer who can feel a rebase coming.",
+    "style": "meme-bold",
+    "shirtColor": "black"
+  },
+  {
+    "slug": "one-more-agent",
+    "title": "one more agent",
+    "tagline": "The last tool call before shipping.",
+    "style": "terminal-minimal",
+    "shirtColor": "white"
+  },
+  {
+    "slug": "works-on-my-agent",
+    "title": "works on my agent",
+    "tagline": "A modern local-dev confession.",
+    "style": "meme-bold",
+    "shirtColor": "black"
+  },
+  {
+    "slug": "tokens-are-money",
+    "title": "tokens are money",
+    "tagline": "Cost awareness for context maximalists.",
+    "style": "terminal-minimal",
+    "shirtColor": "graphite"
+  },
+  {
+    "slug": "read-the-diff",
+    "title": "read the diff",
+    "tagline": "A shirt-sized code review.",
+    "style": "terminal-minimal",
+    "shirtColor": "black"
+  },
+  {
+    "slug": "tests-or-it-didnt-happen",
+    "title": "tests or it didn't happen",
+    "tagline": "For people who verify before posting screenshots.",
+    "style": "terminal-minimal",
+    "shirtColor": "natural"
+  },
+  {
+    "slug": "vibe-compiler",
+    "title": "vibe compiler",
+    "tagline": "For the builder translating intent into shipping code.",
+    "style": "meme-bold",
+    "shirtColor": "white"
+  },
+  {
+    "slug": "context-is-the-product",
+    "title": "context is the product",
+    "tagline": "For people who know the prompt is the interface.",
+    "style": "terminal-minimal",
+    "shirtColor": "black"
+  },
+  {
+    "slug": "approve-the-plan",
+    "title": "approve the plan",
+    "tagline": "Consensus, then execution.",
+    "style": "terminal-minimal",
+    "shirtColor": "graphite"
+  }
+]

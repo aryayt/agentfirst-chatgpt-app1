@@ -1,0 +1,21 @@
+{
+  "name": "agentfirst-chatgpt-app1",
+  "private": true,
+  "version": "0.1.0",
+  "description": "AgentFirst Merch POC — a ChatGPT app (OpenAI Apps SDK / MCP) to design custom merch, preview it, and pay via Stripe. Supabase backbone, manual Printify/Printful fulfillment. No Shopify.",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:mcp": "cd apps/mcp-server && bun run dev",
+    "dev:web": "cd apps/web && bun run dev",
+    "build": "cd apps/mcp-server && bun run build",
+    "tunnel": "tunnel-client run",
+    "stripe:listen": "stripe listen --forward-to localhost:3001/stripe/webhook",
+    "db:push": "supabase db push",
+    "db:seed": "supabase db reset"
+  },
+  "engines": {
+    "bun": ">=1.3.0"
+  }
+}
