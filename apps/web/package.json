@@ -1,0 +1,9 @@
+{
+  "name": "@agentfirst/web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Standalone human-facing store (Vite + React). Not scaffolded yet — see docs/HANDOFF.md.",
+  "scripts": {
+    "dev": "echo 'web app not scaffolded yet — see docs/HANDOFF.md' && exit 0"
+  }
+}

@@ -1,0 +1,21 @@
+# Reproducible dev environment — work inside the container, no host toolchain needed.
+#
+#   docker compose up                       # MCP server, live-reload on :3001
+#   docker compose exec mcp-server bash     # poke around (builder stage has a shell)
+#
+# Secrets come from the gitignored .env via env_file — never baked into an image.
+services:
+  mcp-server:
+    build:
+      context: .
+      target: builder        # dev uses the builder stage (full Bun toolchain + shell)
+    command: bun --watch apps/mcp-server/src/index.ts
+    working_dir: /app
+    env_file: .env
+    environment:
+      MCP_PORT: "3001"
+    ports:
+      - "3001:3001"
+    volumes:
+      - ./apps:/app/apps           # live-edit source from the host
+      - ./supabase:/app/supabase

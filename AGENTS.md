@@ -130,6 +130,16 @@ Tool descriptions stay concise and non-promotional (Apps SDK guideline).
 Real Printify/Printful API. AR try-on (use mockups). ACP/UCP/x402 protocols (schema has
 `agent_ref`/credits fields, but don't implement the protocols yet). Real charges.
 
+## Docker
+
+- `Dockerfile` — multi-stage: `oven/bun:1` builder bundles `apps/mcp-server` to one file;
+  `oven/bun:1-distroless` runtime ships only `dist/` (no shell, no `node_modules`, non-root).
+- `.dockerignore` keeps the build context tiny and blocks `.env` from ever entering a layer.
+- `docker compose up` runs the dev container (live reload; `.env` via `env_file`, never baked in).
+- CI (`.github/workflows/ci.yml`) typechecks + builds + builds the image on every push/PR.
+- Keep the runtime image buildable: `apps/mcp-server` must stay Bun-runnable as you port the
+  real mcp-use app over the current skeleton (`apps/mcp-server/src/index.ts`).
+
 ## Reference
 
 - OpenAI Apps SDK + tunnels: `docs/openai/` (offline capture, fetched 2026-06-05).

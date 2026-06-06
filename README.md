@@ -25,6 +25,19 @@ bun run stripe:listen                     # Stripe webhooks → localhost
 - `docs/openai` — offline OpenAI Apps SDK + Secure MCP Tunnel reference.
 - `docs/decisions` — ADRs.
 
+## Docker
+
+Lightweight multi-stage build (`oven/bun:1` builder → `oven/bun:1-distroless` runtime). The
+server is bundled to a single file, so the runtime image ships only that bundle — no source,
+no dev deps, no `node_modules`. `.dockerignore` keeps `.env` out of every layer.
+
+```bash
+docker build -t agentfirst-mcp .                                 # build
+docker run --rm -p 3001:3001 --env-file .env agentfirst-mcp      # run
+curl localhost:3001/health
+docker compose up                                                # dev container, live reload
+```
+
 ## Status
 
 Foundation in place; backbone (Supabase wiring) and widget port are the active work. See

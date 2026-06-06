@@ -1,0 +1,40 @@
+# Keep the build context tiny and never leak secrets into an image layer.
+
+# secrets — NEVER in an image
+.env
+.env.*
+!.env.example
+
+# deps & build output
+node_modules
+**/node_modules
+dist
+**/dist
+.vite
+**/.vite
+
+# vcs / ci / tooling
+.git
+.gitignore
+.github
+.mcp.json
+
+# docs & heavy assets not needed at runtime
+docs
+**/*.md
+assets
+ob-vault
+
+# os / editor
+.DS_Store
+.vscode
+.idea
+
+# docker meta
+Dockerfile*
+.dockerignore
+docker-compose*.yml
+
+# misc
+coverage
+*.log
